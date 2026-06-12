@@ -1,0 +1,35 @@
+﻿[
+    {
+        "stageId": 1,
+        "label": "Stage 1-1",
+        "placeName": "1F A area",
+        "pollutantTypes": "D",
+        "totalPollutant": 2,
+        "mapPollutants": [2],
+        "timeLimit": 120,
+        "bgIndex": 0,
+        "bgmIndex": 0
+    },
+    {
+        "stageId": 2,
+        "label": "Stage 1-2",
+        "placeName": "1F B area",
+        "pollutantTypes": "A|B",
+        "totalPollutant": 3,
+        "mapPollutants": [2, 1],
+        "timeLimit": 100,
+        "bgIndex": 1,
+        "bgmIndex": 1
+    },
+    {
+        "stageId": 3,
+        "label": "Stage 1-3",
+        "placeName": "1F C area",
+        "pollutantTypes": "A|B|C|D",
+        "totalPollutant": 4,
+        "mapPollutants": [2, 2],
+        "timeLimit": 80,
+        "bgIndex": 2,
+        "bgmIndex": 2
+    }
+]
